@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+			 xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+			 x:Class="counter_waszkiewicz_4f.MainPage"
+			 Title="Counter App">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Nowy licznik"
+				   FontSize="18"
+				   HorizontalOptions="Center" />
+
+            <Entry x:Name="nameEntry"
+				   Placeholder="Nazwa licznika" />
+
+            <Entry x:Name="startValueEntry"
+				   Placeholder="Wartość początkowa"
+				   Keyboard="Numeric" />
+
+            <Button Text="Dodaj licznik"
+					Clicked="OnAddCounterClicked" />
+
+            <BoxView HeightRequest="2"
+					 Color="Gray"
+					 Margin="0,10" />
+
+            <VerticalStackLayout x:Name="counterList"
+								 Spacing="10" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
